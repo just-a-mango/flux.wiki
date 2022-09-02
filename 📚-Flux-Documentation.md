@@ -1,4 +1,3 @@
-# 📚 Flux Documentation
 ### Expressions
 ```
 - (obj.property)
