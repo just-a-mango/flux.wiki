@@ -1,4 +1,3 @@
-# Everything currently known that doesn't work
 - **Triple parentheses in expressions**\
   Example:
   ```sh
